@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.shellsort.controller.ShellSortController"
+            prefWidth="600" prefHeight="400">
+
+    <top>
+        <Label text="Shell Sort Program - Amilcar Systems"
+               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+            <Label text="Enter numbers separated by spaces:" />
+            <TextArea fx:id="inputArea" prefRowCount="4" wrapText="true" />
+
+            <Button fx:id="sortButton"
+                    text="Sort Numbers"
+                    onAction="#onSortClicked"
+                    style="-fx-font-size: 14px; -fx-background-color: #4CAF50; -fx-text-fill: white; -fx-padding: 8 20 8 20;" />
+
+            <Label text="Sorted result:" />
+            <TextArea fx:id="outputArea" editable="false" prefRowCount="4" wrapText="true" />
+        </VBox>
+    </center>
+</BorderPane>

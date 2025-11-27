@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.radixsortvisualsimulator.controller.RadixSortController">
+
+    <top>
+        <HBox spacing="15" alignment="CENTER">
+            <Button text="Shuffle" onAction="#shuffle"/>
+            <Button text="Start Radix Sort" onAction="#start"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <HBox fx:id="barsBox" spacing="5" alignment="BOTTOM_CENTER"/>
+            <Text fx:id="statusText" text="Ready"/>
+        </VBox>
+    </center>
+
+</BorderPane>

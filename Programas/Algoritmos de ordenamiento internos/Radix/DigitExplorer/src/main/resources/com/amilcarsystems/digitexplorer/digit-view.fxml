@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.digitexplorer.controller.DigitExplorerController">
+
+    <top>
+        <VBox spacing="10">
+            <Label text="Digit Explorer - Radix Quest"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <Label fx:id="phaseLabel" text="Waiting..."/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true">
+            <content>
+                <FlowPane fx:id="bucketPane" hgap="12" vgap="12"/>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="12">
+            <Button text="Generate Numbers" onAction="#onGenerate"/>
+            <Button text="Next Phase" onAction="#onNextPhase"/>
+            <Button text="Reset" onAction="#onReset"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

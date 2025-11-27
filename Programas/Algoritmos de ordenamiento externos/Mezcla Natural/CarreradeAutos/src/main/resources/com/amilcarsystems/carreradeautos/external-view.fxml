@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.carreradeautos.controller.ExternalMergeController"
+            style="-fx-background-color: #111;">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="🏎 Carrera de Autos - Mezcla Externa"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #fff;"/>
+            <Label text="Ordena los autos por tiempo de carrera"
+                   style="-fx-text-fill: #ccc;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="20" style="-fx-alignment: center;">
+
+            <VBox spacing="10">
+                <Label text="Before Sorting" style="-fx-text-fill: #fff;"/>
+                <ListView fx:id="listBefore" prefWidth="260" prefHeight="300"
+                          style="-fx-background-color: #222; -fx-border-color: #facc15; -fx-border-width: 2; -fx-text-fill: #fff;"/>
+            </VBox>
+
+            <VBox spacing="15" style="-fx-alignment: center;">
+                <Label text="Amount:" style="-fx-text-fill: #fff;"/>
+                <TextField fx:id="txtAmount" promptText="Example: 8" maxWidth="160"/>
+                <Button text="Generate Cars" onAction="#generateCars" prefWidth="160"
+                        style="-fx-background-color: #22c55e; -fx-text-fill: black; -fx-font-weight: bold;"/>
+                <Button text="🏁 Sort (External Merge)" onAction="#sortExternalMerge" prefWidth="160"
+                        style="-fx-background-color: #3b82f6; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </VBox>
+
+            <VBox spacing="10">
+                <Label text="After Sorting" style="-fx-text-fill: #fff;"/>
+                <ListView fx:id="listAfter" prefWidth="260" prefHeight="300"
+                          style="-fx-background-color: #222; -fx-border-color: #22c55e; -fx-border-width: 2; -fx-text-fill: #fff;"/>
+            </VBox>
+
+        </HBox>
+    </center>
+
+</BorderPane>

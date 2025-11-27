@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.soundsortfx.controller.SoundSortController">
+
+    <top>
+        <Label text="🎧 SoundSortFX - ShellSort"
+               style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+
+            <Label text="Ingresa números separados por comas:"/>
+            <TextField fx:id="txtNumbers"
+                       promptText="Ej: 45, 12, 78, 5, 60"/>
+
+            <Button text="🔊 Play Sort"
+                    onAction="#onSort"/>
+
+            <Label text="Antes:"/>
+            <TextArea fx:id="txtBefore" editable="false" prefHeight="80"/>
+
+            <Label text="Después:"/>
+            <TextArea fx:id="txtAfter" editable="false" prefHeight="80"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

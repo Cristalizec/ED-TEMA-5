@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.quicksortlab.controller.QuickSortController">
+
+    <Label layoutX="240" layoutY="20" text="Quick Sort" />
+
+    <Label layoutX="40" layoutY="70" text="Enter numbers (comma separated):"/>
+
+    <TextField fx:id="inputField"
+               layoutX="40"
+               layoutY="100"
+               prefWidth="500" />
+
+    <Button text="Sort"
+            layoutX="180"
+            layoutY="150"
+            onAction="#onSort"/>
+
+    <Button text="Clear"
+            layoutX="300"
+            layoutY="150"
+            onAction="#onClear"/>
+
+    <Label layoutX="40" layoutY="200" text="Sorted result:"/>
+
+    <TextArea fx:id="resultArea"
+              layoutX="40"
+              layoutY="230"
+              prefWidth="500"
+              prefHeight="120"/>
+
+</AnchorPane>

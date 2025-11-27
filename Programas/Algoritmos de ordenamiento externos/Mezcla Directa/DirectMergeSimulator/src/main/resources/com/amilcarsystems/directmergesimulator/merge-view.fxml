@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.directmergesimulator.controller.MergeFlowController">
+
+    <!-- TITULO -->
+    <top>
+        <HBox alignment="CENTER" spacing="10">
+            <Label text="🌊 MergeFlow FX - Simulador de Mezcla Directa"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        </HBox>
+    </top>
+
+    <!-- CONTENIDO CENTRAL -->
+    <center>
+
+        <GridPane hgap="15" vgap="10" alignment="CENTER">
+
+            <Label text="Archivo / Río A" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label text="Archivo / Río B" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Resultado Final" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+
+            <TextArea fx:id="txtStreamA"
+                      editable="false"
+                      prefHeight="150"
+                      prefWidth="150"
+                      GridPane.rowIndex="1"
+                      GridPane.columnIndex="0"/>
+
+            <TextArea fx:id="txtStreamB"
+                      editable="false"
+                      prefHeight="150"
+                      prefWidth="150"
+                      GridPane.rowIndex="1"
+                      GridPane.columnIndex="1"/>
+
+            <TextArea fx:id="txtResult"
+                      editable="false"
+                      prefHeight="150"
+                      prefWidth="150"
+                      GridPane.rowIndex="1"
+                      GridPane.columnIndex="2"/>
+
+        </GridPane>
+
+    </center>
+
+    <!-- PARTE INFERIOR -->
+    <bottom>
+        <VBox spacing="8" alignment="CENTER">
+
+            <Label fx:id="lblMessage"
+                   text="Esperando acción..."
+                   style="-fx-font-size: 13px;"/>
+
+            <Button fx:id="btnStart"
+                    text="Fusionar siguiente número"
+                    onAction="#onStartMerge"
+                    prefWidth="200"
+                    style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+        </VBox>
+    </bottom>
+
+</BorderPane>

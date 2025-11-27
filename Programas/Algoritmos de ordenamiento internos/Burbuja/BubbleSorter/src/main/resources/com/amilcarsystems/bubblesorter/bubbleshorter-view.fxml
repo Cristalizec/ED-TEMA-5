@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.bubblesorter.controller.BubbleSortController">
+
+    <center>
+        <VBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="Método de Ordenamiento Burbuja"
+                   style="-fx-font-size: 18; -fx-font-weight: bold;" />
+
+            <Label text="Ingresa los números separados por comas:" />
+            <TextField fx:id="txtNumbers" promptText="Ejemplo: 5,2,9,1" maxWidth="250"/>
+
+            <Button text="Ordenar" onAction="#onSortClick" maxWidth="150"/>
+
+            <TextArea fx:id="txtResult" prefRowCount="4" prefWidth="300" editable="false"/>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.galaxysortfx.controller.GalaxyController"
+            style="-fx-background-color: black;">
+
+    <!-- HEADER GALÁCTICO -->
+    <top>
+        <HBox spacing="10"
+              style="-fx-background-color:#0f172a; -fx-alignment:center; -fx-min-height:60;">
+            <Label text="🌌 GALAXY SORT CONTROL CENTER"
+                   style="-fx-text-fill:#38bdf8; -fx-font-size:20px; -fx-font-weight:bold;"/>
+        </HBox>
+    </top>
+
+    <!-- CENTRO -->
+    <center>
+        <VBox spacing="10"
+              style="-fx-alignment:center;">
+
+            <ListView fx:id="listView"
+                      prefWidth="500"
+                      prefHeight="300"
+                      style="-fx-background-color:#020617; -fx-border-color:#38bdf8; -fx-border-width:2; -fx-font-size:14px;"/>
+
+            <Text fx:id="statusText"
+                  text="Waiting for galaxy command..."
+                  style="-fx-fill:#fde68a; -fx-font-size:14px;"/>
+
+        </VBox>
+    </center>
+
+    <!-- BOTONES DE ACCIÓN -->
+    <bottom>
+        <HBox spacing="8"
+              style="-fx-alignment:center; -fx-background-color:#0f172a; -fx-min-height:80;">
+
+            <Button text="🌟 Generate Galaxy"
+                    onAction="#generatePlanets"
+                    style="-fx-background-color:#22c55e; -fx-text-fill:black; -fx-font-weight:bold;" />
+
+            <Button text="⚖ Sort by Mass"
+                    onAction="#sortByMass"
+                    style="-fx-background-color:#3b82f6; -fx-text-fill:white; -fx-font-weight:bold;" />
+
+            <Button text="📏 Sort by Distance"
+                    onAction="#sortByDistance"
+                    style="-fx-background-color:#a855f7; -fx-text-fill:white; -fx-font-weight:bold;" />
+
+            <Button text="🔁 Invert"
+                    onAction="#invertUniverse"
+                    style="-fx-background-color:#f97316; -fx-text-fill:black; -fx-font-weight:bold;" />
+
+            <Button text="💀 Clear"
+                    onAction="#clearGalaxy"
+                    style="-fx-background-color:#ef4444; -fx-text-fill:white; -fx-font-weight:bold;" />
+
+        </HBox>
+    </bottom>
+
+</BorderPane>
